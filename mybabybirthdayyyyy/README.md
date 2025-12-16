@@ -1,13 +1,13 @@
 ## birthday-basic
 
 ### Description
-These are the first three static web pages I ever wrote. You can customize them and give them to your friends/significant other/friends who might become your significant other after receiving them, lol.
+Meow, it was my wife's birthday, forked from some respectable mandarin guy translated from them
 
-Because these were the first web pages I wrote for someone, there might be quite a few problems. Please forgive me if you encounter any issues during use.
+Because these were the first web pages I wrote for someone, there might be quite a few problems. Please forgive me if you encounter any issues during use. (Images don't load😭, pls fix)
 
 ### Online Preview
-http://119.23.212.211:8080/birthday-basic/
-Username: 123 Password: 123
+right click in VS Code and go live with Live Studio
+Username and pass check in login.js
 
 ### Prerequisites
 If you have relevant front-end development experience, you can freely modify this template. I believe the code I wrote back then will drive you crazy (manual smirk, I'm angry at myself when I look at it now).
@@ -19,7 +19,7 @@ If you only have a basic understanding of relevant knowledge, you can read the g
 ### Template Introduction
 #### Changing the Password
 In the current directory, there is a js/login.js file:
-```javascript
+```JavaScript
 // Modify 123, 123 here to change the login username and password
 if(userName=="123" &&  pwd=="123"){
 event.preventDefault();
@@ -86,25 +86,13 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 </div>
 ```
 
-## How to Share with Others
-1. Compress the files into an archive and send it to others.
-2. Deploy to a cloud server or virtual host.
-1. Deploying to a cloud server requires owning your own cloud server. There are many deployment methods; here are two recommended methods:
-- Using Tomcat:
-Download and extract Tomcat on the server. After extraction, open the webapps folder, and create a new folder with an English name (this will be the path name). After downloading this project, copy the current directory (note: only copy the files, including index.html and other HTML, CSS, and JS files) into the newly created folder, then restart Tomcat.
-- Using Nginx:
-The method is similar; I won't go into detail here, you can search for it on Baidu.
-2. For deployment to a virtual host, there will be tutorials provided by the virtual host provider.
-
-If you need to access it using a domain name, please purchase a domain name first and then follow the tutorial for DNS resolution.
-
 ## Notes
 Please use the Google Chrome browser!
 
-No mobile version available!
+No mobile version available! (idk just check)
 
 ## Other Questions
-If you have any questions, please send an email to guoxiaofeng_2015@163.com. I will continue to update the readme with common issues.
+message me on discord/linkedin(info on my readme)
 
 ## Development Plan
 1. Modify the Memories page layout to ensure widescreen adaptability.
